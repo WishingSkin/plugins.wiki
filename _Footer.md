@@ -1,0 +1,1 @@
+本 Wiki 仅作为导航索引使用，各插件详细文档维护于 [WishingSkin/plugins](https://github.com/WishingSkin/plugins) 对应目录中。安全问题请通过 [Private Vulnerability Reporting](https://github.com/WishingSkin/plugins/security/advisories/new) 私密报告。
